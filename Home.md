@@ -47,6 +47,6 @@ File structure:
 
 ### Adding a new component
 - If the component may be reused across different views or in other components, create a new folder for the component in `/src/client/components`, and within that folder create `index.js`
-  - e.g. Comment, MediaView
+  - e.g. Comment, MediaView, Analytics
 - If this new component will only be used as part of another component, create a js file for that component within the parent component's folder
   - e.g. MediaPlayer.js, AdminListingsToggle.js
