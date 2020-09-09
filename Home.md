@@ -3,6 +3,13 @@
 ## App Architecture
 
 File structure:
+
+- 📁 .github
+  - GitHub actions and Dependabot config are found here
+- 📁 migrations
+  - Mongo migration scripts
+- 📁 public
+  - Contains all images that the server will serve
 - 📁 src
   - 📁 client
     - 📁 components
