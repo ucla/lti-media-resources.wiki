@@ -40,13 +40,13 @@ File structure:
 ## Adding new features
 
 ### Creating a new backend route
-1. Create a function in `/src/server/models/mediaqueries.js` to get raw data from the database, such as through queries or aggregations
-2. In the appropriate service in `/src/server/services`, call the query function and modify/format data as needed
-3. Create the backend route in `/src/server/api/` that calls the service and returns what's returned from the service
+1. Create a function in 📁`/src/server/models/mediaqueries.js` to get raw data from the database, such as through queries or aggregations
+2. In the appropriate service in 📁`/src/server/services`, call the query function and modify/format data as needed
+3. Create the backend route in 📁`/src/server/api/` that calls the service and returns what's returned from the service
 4. On the frontend, use Axios http request to the route
 
 ### Adding a new component
-- If the component may be reused across different views or in other components, create a new folder for the component in `/src/client/components`, and within that folder create `index.js`
+- If the component may be reused across different views or in other components, create a new folder for the component in 📁`/src/client/components`, and within that folder create 📄`index.js`
   - e.g. Comment, MediaView, Analytics
 - If this new component will only be used as part of another component, create a js file for that component within the parent component's folder
   - e.g. MediaPlayer.js, AdminListingsToggle.js
